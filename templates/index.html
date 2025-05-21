@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+
+{% block sidebar %}
+    <div class="p-3">
+        <div class="fw-bold fs-5 mb-3">주제 리스트</div>
+        {% for topic in topics %}
+            <a href="/?topic={{ topic.id }}" class="btn topic-btn {% if selected_topic and selected_topic.id == topic.id %}selected{% endif %}">
+                {{ topic.name }} <span class="badge bg-secondary">{{ topic.posts|length }}</span>
+            </a>
+        {% endfor %}
+        <a href="{{ url_for('write_post') }}" class="btn btn-success write-btn">글쓰기</a>
+    </div>
+{% endblock %}
+
+{% block content %}
+    {% if not selected_topic %}
+        <div class="text-center text-muted mt-5">
+            <h4>주제를 선택하세요</h4>
+        </div>
+    {% else %}
+        <h2 class="mb-4">{{ selected_topic.name }}</h2>
+        {% if posts %}
+            {% for post in posts %}
+                <div class="card post-card">
+                    <div class="card-body">
+                        <h5 class="card-title">{{ post.title }}</h5>
+                        <p class="card-text">{{ post.content }}</p>
+                        <div class="text-end text-secondary small">
+                            {{ post.author }} | {{ post.created_at.strftime('%Y-%m-%d %H:%M') }}
+                        </div>
+                    </div>
+                </div>
+            {% endfor %}
+        {% else %}
+            <div class="alert alert-info">이 주제에는 게시글이 없습니다.</div>
+        {% endif %}
+    {% endif %}
+{% endblock %} 
