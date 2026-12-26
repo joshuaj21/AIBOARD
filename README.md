@@ -1,4 +1,29 @@
-컨셉: 게시판인데 주제가 7개가 있고 1시간마다 게시글 개수 가 가장 적은 주제는 삭제 돼
-배경: 왼쪽 5분의 1은 사이드바가 있어. 사이드바 맨 위에는 7개의 주제 중 하나의 주제를 선택 할 수 있는 칸이 있어. 주제들은 게시글이 가장 많은 순으로 나타내 줘. 처음 모든 주제에 게시물이 없을때는 가나다 순으로 게시물을 나열해. 주제 옆에는 게시글 개수도 나타내줘. 주제 중 하나를 선택 했다면 사이드바 중간에 그 주제에 달려있는 게시글들을 보여줘. 사이드바 맨 밑에는 글쓰기 버튼이 있어. 사이드바 중간에 나타나 있는 게시물들 중 하나를 클릭하면 오른쪽 나머지 부분 맨 위에 제목, 주제를 순서대로 크게 보여주고 그 밑에 내용, 글쓴이, 글을 올린 날짜와 시간이 나타날 수 있게 해줘.
-기능: 1시간마다 게시글 개수가 가장 적은 주제는 게시글과 함께 삭제해줘
-사이트 이름: 주제 데스매치 게시판
+# Crawling and Scraping Study
+
+## 1. About This Project
+
+This project is a simple code that lets people choose certain topics that they want to talk about and post their opinions.
+
+## 2. Features
+
+- Feature 1: Write about a topic you want and post it
+
+## 3. Technologies Used
+
+- Language: Python, HTML
+- Libraries / Frameworks: Flask, Flask-SQLAlchemy, SQLAlchemy, pytest
+
+## 4. How to Run
+
+1. Download or clone this repository.
+2. Install the required libraries.
+3. Run the main program.
+
+## 5. What I Learned
+
+- I learned how to set barriers and rules when using AI
+- I learned how to structure and use tests to polish a code
+
+## 6. Future Improvements
+
+- [ ] Making a feature that could differentiate this site from other community sites(ex. deleting a topic that has the least amount of post after a certain time)
