@@ -7,6 +7,7 @@ This project is a simple code that lets people choose certain topics that they w
 ## 2. Features
 
 - Feature 1: Write about a topic you want and post it
+- Feature 2: Read other people's opinions on ceratin topics
 
 ## 3. Technologies Used
 
