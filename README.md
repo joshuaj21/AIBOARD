@@ -1,4 +1,4 @@
-# Crawling and Scraping Study
+# AIBOARD
 
 ## 1. About This Project
 
